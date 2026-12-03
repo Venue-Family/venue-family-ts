@@ -1,0 +1,70 @@
+{
+  "name": "@venue-family/sdk",
+  "version": "1.0.0",
+  "description": "Official TypeScript & JavaScript SDK for Venue Family API, events, tickets, SEO, calendar, and dynamic embeds.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./events": {
+      "types": "./dist/events/index.d.ts",
+      "import": "./dist/events/index.js",
+      "require": "./dist/events/index.cjs"
+    },
+    "./tickets": {
+      "types": "./dist/tickets/index.d.ts",
+      "import": "./dist/tickets/index.js",
+      "require": "./dist/tickets/index.cjs"
+    },
+    "./seo": {
+      "types": "./dist/seo/index.d.ts",
+      "import": "./dist/seo/index.js",
+      "require": "./dist/seo/index.cjs"
+    },
+    "./calendar": {
+      "types": "./dist/calendar/index.d.ts",
+      "import": "./dist/calendar/index.js",
+      "require": "./dist/calendar/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Venue-Family/venue-family-ts.git"
+  },
+  "homepage": "https://github.com/Venue-Family/venue-family-ts#readme",
+  "bugs": {
+    "url": "https://github.com/Venue-Family/venue-family-ts/issues"
+  },
+  "keywords": [
+    "venue-family",
+    "events",
+    "ticketing",
+    "sdk",
+    "typescript",
+    "api"
+  ],
+  "author": "Venue Family Team <support@venuefamily.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^30.0.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.0",
+    "vitest": "^4.1.11"
+  }
+}
